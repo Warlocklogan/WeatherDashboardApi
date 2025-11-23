@@ -13,21 +13,21 @@
 
 - **Backend:** [Go (Golang)](https://go.dev/)
 - **External Data:** Uses the [OpenWeatherMap](https://openweathermap.org/) API.
-- **Routing/Framework:** [Gin Gonic](https://gin-gonic.com/).
+- **Routing/Framework:** Standard Go `net/http` package.
 
 ## ⚙️ Getting Started
 
 ### Prerequisites
 
-- Go **1.25.4 or higher** installed.
+- Go **1.22.2 or higher** installed.
 
 ### Setup and Running Locally
 
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/Warlocklogan/WeatherDashboardApi.git
-    cd WeatherDashboardApi
+    git clone https://github.com/Warlocklogan/WeatherDashboard
+    cd backoffice
     ```
 
 2.  **Configure Environment Variables:**
